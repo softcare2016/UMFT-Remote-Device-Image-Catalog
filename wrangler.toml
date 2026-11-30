@@ -1,0 +1,11 @@
+name = "umft-device-image-catalog"
+main = "worker.js"
+compatibility_date = "2026-11-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "umft-device-image-catalogl"
+database_id = "f629661a-1de6-4a19-867d-4eef59971952"
+
+[vars]
+CATALOG_VERSION = "1"
